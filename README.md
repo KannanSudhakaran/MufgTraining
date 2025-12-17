@@ -1,2 +1,1 @@
-# MufgTraining
-Created via MCP protocol
+This is created via MCP protocol from agent githubcopilot. MCP rocks!!!
